@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XOWM version="2">
+    <Theme>Breeze Dark</Theme>
+    <QtStyle>Breeze</QtStyle>
+    <AccentColor>#935cd8</AccentColor>
+    <SyncKdeGlobals>true</SyncKdeGlobals>
+    <IconTheme>breeze-dark</IconTheme>
+    <Font family="Sans Serif" size="10"/>
+    <Cursor theme="breeze_cursors" size="24"/>
+    <UserProfile name="User" icon=""/>
+    <MenuHeader>X.OWM Applications</MenuHeader>
+    <ShowMenuSearch>true</ShowMenuSearch>
+    <ShowDetectedApps>true</ShowDetectedApps>
+    <MenuShowCategories>true</MenuShowCategories>
+    <MenuShowRecent>true</MenuShowRecent>
+    <MenuRecentLimit>6</MenuRecentLimit>
+    <Wallpaper mode="fill"></Wallpaper>
+    <ApplyDisplayScript>true</ApplyDisplayScript>
+    <PanelHeight>32</PanelHeight>
+    <PanelPosition>bottom</PanelPosition>
+    <PanelAutoHide>false</PanelAutoHide>
+    <ShowAllWorkspacesOnTaskbar>false</ShowAllWorkspacesOnTaskbar>
+    <TaskListMode>all</TaskListMode>
+    <Workspaces>4</Workspaces>
+    <FocusPolicy>click</FocusPolicy>
+    <EdgeSnap>true</EdgeSnap>
+    <RespectMotifHints>true</RespectMotifHints>
+    <Notifications enabled="true" dnd="false" position="top-right" timeout="5000" maxVisible="4"/>
+    <RootMenu>
+        <MenuItem label="X.OWM Setup" icon="preferences-system">setup</MenuItem>
+    </RootMenu>
+    <Key mask="A" key="Return">exec:konsole</Key>
+    <Key mask="A" key="d">exec:kate</Key>
+    <Key mask="A" key="e">exec:dolphin</Key>
+    <Key mask="A" key="q">close</Key>
+    <Key mask="A" key="Escape">exit</Key>
+</XOWM>

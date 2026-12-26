@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=X.OWM Network
+Comment=Manage Wi-Fi and NetworkManager connections
+Exec=xowm-nm
+Icon=network-wireless
+Terminal=false
+Categories=Network;System;Settings;

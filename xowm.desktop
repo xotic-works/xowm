@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=X.OWM
+Comment=X.Otic Window Manager
+Exec=xowm
+TryExec=xowm
+Type=Application
+X-GNOME-WMName=X.OWM
+X-LightDM-DesktopName=X.OWM
+DesktopNames=XOTIC:XOWM

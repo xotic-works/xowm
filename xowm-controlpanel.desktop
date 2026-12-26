@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=X.OWM Control Panel
+Comment=Network, audio, and power controls for X.OWM
+Exec=xowm-controlpanel
+Icon=preferences-system
+Terminal=false
+Categories=Settings;HardwareSettings;

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=X.OWM Audio
+Comment=Control audio volume and devices
+Exec=xowm-pa
+Icon=audio-volume-high
+Terminal=false
+Categories=AudioVideo;System;Settings;

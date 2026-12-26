@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=X.OWM Power & Display
+Comment=Manage power profiles and display timeouts
+Exec=xowm-powerset
+Icon=preferences-system-power-management
+Terminal=false
+Categories=Settings;HardwareSettings;
